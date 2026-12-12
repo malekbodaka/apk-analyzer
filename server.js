@@ -3,6 +3,10 @@ const multer = require('multer');
 const { exec } = require('child_process');
 const fs = require('fs');
 const path = require('path');
+const cors = require('cors'); // أضفنا هذا السطر
+
+const app = express();
+app.use(cors()); // أضفنا هذا السطر
 
 const app = express();
 const upload = multer({ dest: 'uploads/' });
