@@ -22,6 +22,7 @@ jobs:
       run: |
         npm install @capacitor/core @capacitor/cli @capacitor/android
         npx cap init "APK Analyzer" com.malek.analyzer --web-dir=public
+        rm -rf android
         npx cap add android
         npx cap sync
 
