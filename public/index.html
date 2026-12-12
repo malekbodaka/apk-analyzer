@@ -53,11 +53,11 @@
             const formData = new FormData();
             formData.append('apk', fileInput.files[0]);
             
-            status.innerText = 'جارٍ التفكيك والتحليل...';
+            status.innerText = 'جارٍ التفكيك والتحليل... (قد يستغرق دقيقة)';
             results.style.display = 'none';
 
             try {
-                const response = await fetch('http://127.0.0.1:3000/analyze', {
+                const response = await fetch('https://apk-analyzer-xmjj.onrender.com/analyze', {
                     method: 'POST',
                     body: formData
                 });
@@ -81,10 +81,10 @@
                         codeList.innerHTML += `<div class="code-block"><span class="code-title">${c.name}</span>${c.content.replace(/</g, '&lt;')}</div>`;
                     });
                 } else {
-                    status.innerText = 'خطأ في التفكيك';
+                    status.innerText = 'خطأ في التفكيك: ' + (data.error || 'خطأ غير معروف');
                 }
             } catch (err) {
-                status.innerText = 'فشل الاتصال بالسيرفر';
+                status.innerText = 'فشل الاتصال بالسيرفر السحابي';
             }
         }
     </script>
