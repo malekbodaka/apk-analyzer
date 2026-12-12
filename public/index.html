@@ -57,7 +57,7 @@
             results.style.display = 'none';
 
             try {
-                const response = await fetch('/analyze', {
+                const response = await fetch('http://127.0.0.1:3000/analyze', {
                     method: 'POST',
                     body: formData
                 });
