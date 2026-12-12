@@ -3,16 +3,14 @@ const multer = require('multer');
 const { exec } = require('child_process');
 const fs = require('fs');
 const path = require('path');
-const cors = require('cors'); // أضفنا هذا السطر
+const cors = require('cors');
 
 const app = express();
-app.use(cors()); // أضفنا هذا السطر
-
-const app = express();
-const upload = multer({ dest: 'uploads/' });
+app.use(cors());
 app.use(express.static('public'));
 
-// دالة لقراءة الملفات واستخراج الروابط
+const upload = multer({ dest: 'uploads/' });
+
 function extractLinksAndCode(dir, regex, codeFiles) {
     let urls = new Set();
     
@@ -30,15 +28,12 @@ function extractLinksAndCode(dir, regex, codeFiles) {
                 if (file.endsWith('.smali') || file.endsWith('.java') || file.endsWith('.xml')) {
                     try {
                         const content = fs.readFileSync(fullPath, 'utf8');
-                        // استخراج الروابط
                         let match;
                         while ((match = regex.exec(content)) !== null) {
-                            // تجاهل روابط النظام المعروفة
                             if (!match[0].includes('schemas.android.com') && !match[0].includes('creativecommons.org') && !match[0].includes('w3.org')) {
                                 urls.add(match[0]);
                             }
                         }
-                        // حفظ عينات من الكود
                         if (codeFiles.length < 5 && (file.endsWith('.smali') || file.endsWith('.java')) && content.length > 200) {
                             codeFiles.push({ name: file, content: content.substring(0, 1500) + '\n...' });
                         }
@@ -58,13 +53,16 @@ app.post('/analyze', upload.single('apk'), (req, res) => {
     const outDir = `out_${Date.now()}`;
 
     exec(`jadx -d ${outDir} ${apkPath}`, (error, stdout, stderr) => {
-        if (error) return res.status(500).send(`Error: ${stderr}`);
+        if (error) {
+            // تنظيف الملف إذا فشل
+            if (fs.existsSync(apkPath)) fs.unlinkSync(apkPath);
+            return res.status(500).send(`Error: ${stderr}`);
+        }
 
         let permissions = [];
         let urls = new Set();
         let codeSnippets = [];
 
-        // استخراج الأذونات
         try {
             const manifestPath = path.join(outDir, 'resources', 'AndroidManifest.xml');
             if (fs.existsSync(manifestPath)) {
@@ -77,7 +75,6 @@ app.post('/analyze', upload.single('apk'), (req, res) => {
             }
         } catch (e) {}
 
-        // استخراج الروابط والأكواد
         try {
             const urlRegex = /https?:\/\/[^\s"'<>()]+/g;
             const sourcesDir = path.join(outDir, 'sources');
@@ -91,8 +88,9 @@ app.post('/analyze', upload.single('apk'), (req, res) => {
             codeSnippets: codeSnippets
         });
 
-        fs.unlinkSync(apkPath); 
+        if (fs.existsSync(apkPath)) fs.unlinkSync(apkPath); 
     });
 });
 
-app.listen(3000, () => console.log('Server running on http://localhost:3000'));
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
