@@ -1,0 +1,269 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: 0VgE0i4p7SKSQLG71m+NWLLaZXIbHsTvMa0gDiXiAMc=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: 3S6lRTnLebwkDLrZoxN9k6kscsVlr/eFuBkXN2A974E=
+
+Name: assets/assets/LICENSE-kenney-CC0.txt
+SHA-256-Digest: 0XKpFUijULlpVBTgYSBNJtZQkWUEZOmxyzZNDuCpoyw=
+
+Name: assets/assets/fonts/LilitaOne-Regular.ttf
+SHA-256-Digest: vVjGmw6by33M4/l7QTtSYI15vkGgiSzuxwqCueQf6gM=
+
+Name: assets/assets/fonts/OFL-LilitaOne.txt
+SHA-256-Digest: Z4BgDf6lsYtUGsc2+dEkHOaLECNG0dTFJ4Lsl5/lDZY=
+
+Name: assets/assets/models/chars/Textures/colormap.png
+SHA-256-Digest: rAJeKF/Kqeds9YG8h4XCXqmVUeHphNuYwGs7hSNEb/4=
+
+Name: assets/assets/models/chars/character-female-a.glb
+SHA-256-Digest: WVRwaIBZjUNC77f9ZcJLdtrmTQgF9y6/5/zL7b3LiWA=
+
+Name: assets/assets/models/chars/character-female-b.glb
+SHA-256-Digest: 537KHIGa+AYXc0iqXd8qeKh00WBYB6YmOmsX7V7E7u8=
+
+Name: assets/assets/models/chars/character-female-c.glb
+SHA-256-Digest: WJAUykJaXNbKgApYd/n2a+sxNZC7UedLW35kbREVT0s=
+
+Name: assets/assets/models/chars/character-female-d.glb
+SHA-256-Digest: igFP5G9Y7OoEHjl/6sz1kaNtWcpjxCQ9yjieblgLz9Y=
+
+Name: assets/assets/models/chars/character-female-e.glb
+SHA-256-Digest: 9hW2XD2IsPFt9L5WTZRs9RtWYasg87xW0FIWN16vu6o=
+
+Name: assets/assets/models/chars/character-female-f.glb
+SHA-256-Digest: GVn/b+7RO/YXVy/f5njD6eP5EZsngdaQ6k1jlyt3nz8=
+
+Name: assets/assets/models/chars/character-male-a.glb
+SHA-256-Digest: sYPqyC9ZDpI8LUjbCgGqEGP/ViSnfc7qQ10PjRt/5Pw=
+
+Name: assets/assets/models/chars/character-male-b.glb
+SHA-256-Digest: q52GfqPoHwAffVpDFhK9EplDPxZt5BnTEYJ7RJJxTaA=
+
+Name: assets/assets/models/chars/character-male-c.glb
+SHA-256-Digest: 8RDpOKPJErbXaONQVhZSR7bOGM2PMloTYzQAmjSl2fU=
+
+Name: assets/assets/models/chars/character-male-d.glb
+SHA-256-Digest: ia3paRdHuP77i/DzDrmUCkgLBE9qgQ+nEpbm8WkAwWs=
+
+Name: assets/assets/models/chars/character-male-e.glb
+SHA-256-Digest: bc6IGbrmjDD3NditvC9n+x0EMt/10BvyD/BwQK9iz1s=
+
+Name: assets/assets/models/chars/character-male-f.glb
+SHA-256-Digest: Q1DQu1++OurcPx8HDjmnMVEGzt8xLodyNErPLTJb/nQ=
+
+Name: assets/assets/models/chars/character-male-g.glb
+SHA-256-Digest: 396E6In0VJliqy9G0ZdctyjPai15SHyOJ5Pdv6hLlHo=
+
+Name: assets/assets/models/guns/Textures/colormap.png
+SHA-256-Digest: YSEo1TOGqWxDDyMyBN2xwCphZZB7VYD+hzczZ5tOJnM=
+
+Name: assets/assets/models/guns/blaster-a.glb
+SHA-256-Digest: WM8vNkHwDS2bY9plEHv/WFrot0P8i+1bryWogvX/MH0=
+
+Name: assets/assets/models/guns/blaster-c.glb
+SHA-256-Digest: jrEztk25eSKhAL8J5f1Da+/+nquEoI4AfM7ozD6WxB8=
+
+Name: assets/assets/models/guns/blaster-f.glb
+SHA-256-Digest: eI6Bc54xp0wQVlU74OkZ9hPIRNPtmYwDWF1G6Ic+eyA=
+
+Name: assets/assets/models/guns/blaster-h.glb
+SHA-256-Digest: tJfO/rY8n/NIO7jjWYINXKz/A6YQCz+CZkY1v47YQ2E=
+
+Name: assets/assets/models/guns/blaster-l.glb
+SHA-256-Digest: OgEdnqvuZz+neN69IEjl3Q19h2McN4kar0VEsqBa3LQ=
+
+Name: assets/assets/models/guns/blaster-r.glb
+SHA-256-Digest: bFV5xDWd8sp6G/Kw97jQgHj5MEn4xD0RaNMyoE2vHFM=
+
+Name: assets/assets/models/guns/clip-small.glb
+SHA-256-Digest: 5nN8LXwdthBvpfsZBEOvp5PRTtGmlTCsWQAHvwRWMzI=
+
+Name: assets/assets/models/guns/crate-medium.glb
+SHA-256-Digest: +XJMRR9jufgWLS1uv9c6u+aztPpeOVGrpOrgGyyiT/M=
+
+Name: assets/assets/models/guns/crate-wide.glb
+SHA-256-Digest: 4rVRDS5i9+CDL3y+3BdlRaQu1S7DVR7JUOJ8oXrSkpU=
+
+Name: assets/assets/models/guns/grenade-a.glb
+SHA-256-Digest: ofYPXWRXEc+BtmUbHuyCS2cNxxjGRzF+Iz72F5G+BIo=
+
+Name: assets/assets/models/nature/campfire_stones.glb
+SHA-256-Digest: 6+3t1KjHlrB2vr22GleTkrp+LtuUQ3hXU9Dc0JmUUK4=
+
+Name: assets/assets/models/nature/flower_purpleA.glb
+SHA-256-Digest: KRsJ074LFHefVMw/SP6aruIL5OlUcm2As4uGWajUZhU=
+
+Name: assets/assets/models/nature/flower_redA.glb
+SHA-256-Digest: k+/4hMybLzsaPIuKyg9JA2nfxvCKIrELB1Y2bPmL9t0=
+
+Name: assets/assets/models/nature/flower_yellowA.glb
+SHA-256-Digest: w/dlr0nhzGyTRKsusx3NFEqUIOzSh3ST/i4chD061VI=
+
+Name: assets/assets/models/nature/grass.glb
+SHA-256-Digest: Vac6i7/Ky662irIumTXlWQb1gAlqU4Sv3nNV2sWiaw0=
+
+Name: assets/assets/models/nature/grass_large.glb
+SHA-256-Digest: bBX1845Aygtf6lNlMUGCvxhzuDPrMliM7L8CF+8IvWI=
+
+Name: assets/assets/models/nature/log.glb
+SHA-256-Digest: 8/RdPsYaDCPMYgXcrw1h80bX45Y0EZjUaV4Uj/yX2uI=
+
+Name: assets/assets/models/nature/mushroom_red.glb
+SHA-256-Digest: RohGKcyz9tb5SL+jDiwdqIVXyq4lBc/VB9ru+0/rVy0=
+
+Name: assets/assets/models/nature/plant_bush.glb
+SHA-256-Digest: uWYbG0t1gS4hkqimD5xnB98EooWpoz3ZqiwPvWR5ay0=
+
+Name: assets/assets/models/nature/plant_bushDetailed.glb
+SHA-256-Digest: 9vFnAOmf/Q8T/G2YJx9rdlXpbJICtOhtCHBJu/4PiTQ=
+
+Name: assets/assets/models/nature/plant_bushLarge.glb
+SHA-256-Digest: iiBFLx4Fm77VZUyhuC4stCK0AB23NqqUjRBAi/Qu0ig=
+
+Name: assets/assets/models/nature/rock_largeA.glb
+SHA-256-Digest: p18UuLSNMdjMK3fdrGmbXX1Wo4NA9G9jtwNbqvXYCWk=
+
+Name: assets/assets/models/nature/rock_largeB.glb
+SHA-256-Digest: ObQVcgPk5GYEOSxRsrFIhJ2xrNxrGBfHyRboAKSjH/g=
+
+Name: assets/assets/models/nature/rock_largeC.glb
+SHA-256-Digest: cZ1uEYxmR4vQoC1HC9Tb0FLuRj8d0tIB66eLp2CuY6Y=
+
+Name: assets/assets/models/nature/rock_smallA.glb
+SHA-256-Digest: 4crGJ3t/DJTGnPrOeBwTcL3v3xHXEV1iHpPRGM5sj2w=
+
+Name: assets/assets/models/nature/rock_smallC.glb
+SHA-256-Digest: C53PtPESaM4//gi8OLfIO5gf82zHLSxcnbKFJNB/DKg=
+
+Name: assets/assets/models/nature/rock_tallA.glb
+SHA-256-Digest: F0MtfozTiMNrIamNc6JzIdIXmK1ee5/30Avbmi5IRlI=
+
+Name: assets/assets/models/nature/stump_round.glb
+SHA-256-Digest: RVs7OzwAA/duUOIgQfO3mxQyetzAgUmh9tE6j7g9hEs=
+
+Name: assets/assets/models/nature/tent_detailedOpen.glb
+SHA-256-Digest: 3+Zdlp7hOLvcs6PMiRuI2RXNU1gTGUQhWD1YS0K4fHU=
+
+Name: assets/assets/models/nature/tree_default.glb
+SHA-256-Digest: 0mGjon8bqri+NfU6O667ECUShLkCmJChoBdmXxNm+8U=
+
+Name: assets/assets/models/nature/tree_fat.glb
+SHA-256-Digest: A1NTRpe3qZj5Dh1+c1OUx6uo0/u06Z7LT6zoQaGQaKI=
+
+Name: assets/assets/models/nature/tree_oak.glb
+SHA-256-Digest: Iws418EH1YAcG2iVsITWLYEeQvxyiCtMU3bzXlHX5ww=
+
+Name: assets/assets/models/nature/tree_palm.glb
+SHA-256-Digest: FkE3cH2NGAsziEUBEiyzh8uUgoh+CZ+mQxhcrLKR0Gk=
+
+Name: assets/assets/models/nature/tree_palmBend.glb
+SHA-256-Digest: igdJgReQ2Lv/wq2RAZshmNjeyF+Hf2mMetmdf2b8dNU=
+
+Name: assets/assets/models/nature/tree_palmDetailedTall.glb
+SHA-256-Digest: GkwHea+MuxSGSpzUEPK4RhSHigl6oEG+ebuuhFcF4bw=
+
+Name: assets/assets/models/nature/tree_palmTall.glb
+SHA-256-Digest: BCTWiYGCa/ktZ3yYgowFXQ7asemPsaNItk9C3qnzij0=
+
+Name: assets/assets/models/pirate/Textures/colormap.png
+SHA-256-Digest: +dYkN5pVBc4kh+Rjc/+Znhk5L/jyu32a6MHCrbYNeoA=
+
+Name: assets/assets/models/pirate/barrel.glb
+SHA-256-Digest: 3QATogWRD6ljQ2JpqZuUDi5yy52PAmkc6dgtQDuMs5I=
+
+Name: assets/assets/models/pirate/boat-row-small.glb
+SHA-256-Digest: y208Mkm+cT1RkA7jkemCcAEKCFP1bXU23vEdc/YeVn0=
+
+Name: assets/assets/models/pirate/chest.glb
+SHA-256-Digest: sQKyowzIvU6GtUOMEOSL9pUOLnSsNvdpOYJSANuAG98=
+
+Name: assets/assets/models/pirate/crate.glb
+SHA-256-Digest: XCMI1XGG73LCriTTukzuNQmHpuZuSVOwsu550tk4YtQ=
+
+Name: assets/assets/models/pirate/flag.glb
+SHA-256-Digest: YaLDrfNup4i9vSezLT3zbsFM6lS5iZgWHpVvRf9Ph+4=
+
+Name: assets/assets/models/pirate/palm-detailed-bend.glb
+SHA-256-Digest: PC8m/p4Ve/Qy4EYaKcoFMtLXBIHh0HjiEay98LtRvsY=
+
+Name: assets/assets/models/pirate/palm-detailed-straight.glb
+SHA-256-Digest: lOvGF+fXv9gB7iys9nv6DMcgGDKeX5ZIwczHgDs5TZk=
+
+Name: assets/assets/models/pirate/ship-wreck.glb
+SHA-256-Digest: wQ4k0R+4qOUH09JI/cVllKEbTcVojhBvEjD0XEGakZE=
+
+Name: assets/assets/models/pirate/structure-platform.glb
+SHA-256-Digest: 01yPcpwEFpagbNj4m2FZr1DjJC0keoUeoTfBTfeuaoM=
+
+Name: assets/assets/models/pirate/structure.glb
+SHA-256-Digest: QXOzTmLIdKIdNjrgKFFvGX1Q/6Vi46uKGlqQbYGNKdc=
+
+Name: assets/assets/models/pirate/tower-complete-small.glb
+SHA-256-Digest: F4DxjuGCL8Ub9KLaM1+xj5U1CRYZtOgVSE06DFBwiJc=
+
+Name: assets/assets/models/pirate/tower-watch.glb
+SHA-256-Digest: eUsKmoWUdcTmQY7QTYlMwXixH4l4BYFkSuBaECSdVBI=
+
+Name: assets/assets/models/survival/Textures/colormap.png
+SHA-256-Digest: yYb297AHWVAW3Nx+vRo36uLktdDm02tgKvL23lxMJTI=
+
+Name: assets/assets/models/survival/barrel.glb
+SHA-256-Digest: HR1mfcpc+nkoEUUAKYZV9GQD3WLtPJYR9uZzn+cd4gE=
+
+Name: assets/assets/models/survival/box-large.glb
+SHA-256-Digest: 2AVHe6sFnHkg0mYS1Oe+romhlRIGL2+MO+C4wHIEPns=
+
+Name: assets/assets/models/survival/box.glb
+SHA-256-Digest: ud8RobV3OaJjIHG1KiEZh3Fgzr9MzPcD8hApUTbOhrE=
+
+Name: assets/assets/models/survival/campfire-pit.glb
+SHA-256-Digest: eoY8oWJjpf4xyozspSV8vCIZwFg4MOqG1GqhONEYhug=
+
+Name: assets/assets/models/survival/chest.glb
+SHA-256-Digest: DnPiR0DClnvE9s+6nHFN0vdEC684g1MlVtdL/7B0biI=
+
+Name: assets/assets/models/survival/fence.glb
+SHA-256-Digest: 7mfnM5PV1l+Fjn7cYkX0iHaIND+nIyfdcc91brqOWXI=
+
+Name: assets/assets/models/survival/signpost.glb
+SHA-256-Digest: 22C7ayR1YhNY8btJ/rcu7ackKCkMAlXfaYGKLHD3gEY=
+
+Name: assets/assets/models/survival/structure-metal-roof.glb
+SHA-256-Digest: w3x5i7qh+QU30Q5xFRp7gbAVF1yDMK7oxv08n3p+djg=
+
+Name: assets/assets/models/survival/structure-metal.glb
+SHA-256-Digest: 70ENiZJhYOBKyL0cg0zbGNjOlOa3LtUqrSSqcM2xpxM=
+
+Name: assets/assets/models/survival/tent-canvas.glb
+SHA-256-Digest: Ahz62cHiznRJ5XKLK8IyzAYv68SmewCbusmhMFu1ebc=
+
+Name: classes.dex
+SHA-256-Digest: WZyz8MOYEK882sw+Os5hXGziM09FIrIaMKmiTW2Krz8=
+
+Name: lib/arm64-v8a/libmochiroyale.so
+SHA-256-Digest: VLh1zZocOXL+5Xv0+ML8C8qgwNWndI+VZk+bUrNvmoY=
+
+Name: lib/x86_64/libmochiroyale.so
+SHA-256-Digest: FqmcfQFy9hkTBk3OgALlzCE5C622e4CsnKJWIBBigAM=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA-256-Digest: UJW4PFzrInKhlu180qlm0jLl20UsjaNRMYfk+8MZ2gg=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA-256-Digest: 9YpW9UlNOIMN5qqANhtHBmxPmsBt/yCiZ3ElfjatMnc=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA-256-Digest: IWaR9cqpsxNoDNDJOXYKrcUAa7aPLCRT2PsvGF0Y4w8=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA-256-Digest: awzt7UoghlCD4xVJzfgzT1Yx6HRFAU+t2jTzeQg7tqs=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: JqF1M9hLPMy3qwR3ijw5iQ51y8+PgdKfboef1CeORPE=
+
+Name: resources.arsc
+SHA-256-Digest: OkEBqt7+Fgkw4aQbGmyGxyWi+iznPhxqz3Z297+75w0=
+

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">APK Analyzer</string>
+    <string name="title_activity_main">APK Analyzer</string>
+    <string name="package_name">com.malek.analyzer</string>
+    <string name="custom_url_scheme">com.malek.analyzer</string>
+</resources>
